@@ -85,7 +85,7 @@ Crossosomatales | Aphloiaceae | 1 |  
 Crossosomatales | Crossosomataceae | 8 |  
 Crossosomatales | Geissolomataceae | 1 |  
 Crossosomatales | Guamatelaceae | 1 |  
-Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated | Aug 2025
+Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated | Aug 2025 |
 Crossosomatales | Staphyleaceae | 42 |  
 Crossosomatales | Strasburgeriaceae | 2 |  
 Cucurbitales | Anisophylleaceae | 71 |  
@@ -241,7 +241,7 @@ Saxifragales | Hamamelidaceae | 108 |  
 Saxifragales | Iteaceae | 24 |  
 Saxifragales | Paeoniaceae | 41 |  
 Saxifragales | Peridiscaceae | 11 |  
-Solanales | Hydroleaceae | 14 | General Curatorial Team. MSc Curated | Aug 2025
+Solanales | Hydroleaceae | 14 | General Curatorial Team. MSc Curated | Aug 2025 |
 Solanales | Montiniaceae | 5 |  
 Solanales | Sphenocleaceae | 2 |  
 Trochodendrales | Trochodendraceae | 2 |  
