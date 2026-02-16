@@ -215,7 +215,7 @@ Liliales | Ripogonaceae | 6 |  
 Liliales | Smilacaceae | 267 |  
 Magnoliales | Degeneriaceae | 2 |  
 Magnoliales | Eupomatiaceae | 3 |  
-Magnoliales | Himantandraceae | 1 |  
+Magnoliales | Himantandraceae | 1 | John Parnell 
 Magnoliales | Magnoliaceae | 311 |  
 Malpighiales | Achariaceae | 190 |  
 Malpighiales | Balanopaceae | 9 |  
@@ -267,7 +267,7 @@ Proteales | Nelumbonaceae | 2 |  
 Proteales | Platanaceae | 10 |  
 Proteales | Sabiaceae | 160 |  
 Ranunculales | Circaeasteraceae | 1 |  
-Ranunculales | Eupteleaceae | 2 |  
+Ranunculales | Eupteleaceae | 2 |  John Parnell
 Ranunculales | Lardizabalaceae | 40 |  
 Rosales | Barbeyaceae | 1 |  
 Rosales | Cannabaceae | 108 |  
