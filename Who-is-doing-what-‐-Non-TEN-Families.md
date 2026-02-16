@@ -1,5 +1,3 @@
-# Welcome to the wfo-general-curatorial-team wiki!
-
 ### We are using this to records which non TEN Families have been worked on and by who. 
 
 
