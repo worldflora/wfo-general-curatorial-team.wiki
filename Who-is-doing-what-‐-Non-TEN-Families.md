@@ -85,7 +85,7 @@ Crossosomatales | Aphloiaceae | 1 |  
 Crossosomatales | Crossosomataceae | 8 |  
 Crossosomatales | Geissolomataceae | 1 |  
 Crossosomatales | Guamatelaceae | 1 |  
-Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated |Aug 2025
+Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated | Aug 2025
 Crossosomatales | Staphyleaceae | 42 |  
 Crossosomatales | Strasburgeriaceae | 2 |  
 Cucurbitales | Anisophylleaceae | 71 |  
