@@ -1,13 +1,9 @@
-Welcome to the wfo-general-curatorial-team wiki!
+# Welcome to the wfo-general-curatorial-team wiki!
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<body link="#467886" vlink="#96607D">
+### We are using this to records which non TEN Families have been worked on and by who. 
 
 
-Order | Family | Species | Note
+Order | Family | Species | Note | Date
 -- | -- | -- | --
 Acorales | Acoraceae | 2 |  
 Alismatales | Alismataceae | 121 |  
@@ -89,7 +85,7 @@ Crossosomatales | Aphloiaceae | 1 |  
 Crossosomatales | Crossosomataceae | 8 |  
 Crossosomatales | Geissolomataceae | 1 |  
 Crossosomatales | Guamatelaceae | 1 |  
-Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated
+Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated |Aug 2025
 Crossosomatales | Staphyleaceae | 42 |  
 Crossosomatales | Strasburgeriaceae | 2 |  
 Cucurbitales | Anisophylleaceae | 71 |  
@@ -245,7 +241,7 @@ Saxifragales | Hamamelidaceae | 108 |  
 Saxifragales | Iteaceae | 24 |  
 Saxifragales | Paeoniaceae | 41 |  
 Saxifragales | Peridiscaceae | 11 |  
-Solanales | Hydroleaceae | 14 | General Curatorial Team. MSc Curated
+Solanales | Hydroleaceae | 14 | General Curatorial Team. MSc Curated | Aug 2025
 Solanales | Montiniaceae | 5 |  
 Solanales | Sphenocleaceae | 2 |  
 Trochodendrales | Trochodendraceae | 2 |  
