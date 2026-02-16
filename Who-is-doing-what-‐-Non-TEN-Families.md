@@ -1,5 +1,4 @@
-### We are using this to records which non TEN Families have been worked on and by who. 
-
+### We are using this to records who is curating non TEN Families. If no one is listed then the default is WCVP/POWO.
 
 
 | Order | Family | Species | Note | Date |
