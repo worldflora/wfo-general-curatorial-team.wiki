@@ -69,7 +69,7 @@
 | Brassicales | Salvadoraceae | 10 | | |
 | Brassicales | Setchellanthaceae | 1 | | |
 | Brassicales | Tovariaceae | 2 | | |
-| Brassicales | Tropaeolaceae | 97 | General Curatorial Team | |
+| Brassicales | Tropaeolaceae | 97 | General Curatorial Team (Mark Watson, Peter Moonlight, Jordan Teisher) | Ongoing |
 | Bruniales | Columelliaceae | 8 | | |
 | Canellales | Canellaceae | 21 | | |
 | Canellales | Winteraceae | 93 | | |
@@ -86,7 +86,7 @@
 | Crossosomatales | Crossosomataceae | 8 | | |
 | Crossosomatales | Geissolomataceae | 1 | | |
 | Crossosomatales | Guamatelaceae | 1 | | |
-| Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. MSc Curated | Aug 2025 |
+| Crossosomatales | Stachyuraceae | 12 | General Curatorial Team. (Haoyang You) | Aug 2025 |
 | Crossosomatales | Staphyleaceae | 42 | | |
 | Crossosomatales | Strasburgeriaceae | 2 | | |
 | Cucurbitales | Anisophylleaceae | 71 | | |
@@ -242,7 +242,7 @@
 | Saxifragales | Iteaceae | 24 | | |
 | Saxifragales | Paeoniaceae | 41 | | |
 | Saxifragales | Peridiscaceae | 11 | | |
-| Solanales | Hydroleaceae | 14 | General Curatorial Team. MSc Curated | Aug 2025 |
+| Solanales | Hydroleaceae | 14 | General Curatorial Team. (Katie Mahon) | Aug 2025 |
 | Solanales | Montiniaceae | 5 | | |
 | Solanales | Sphenocleaceae | 2 | | |
 | Trochodendrales | Trochodendraceae | 2 | | |
