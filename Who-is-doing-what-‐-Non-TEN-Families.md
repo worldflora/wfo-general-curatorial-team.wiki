@@ -99,7 +99,7 @@ If no one is listed then the default is WCVP/POWO.
 | Ericales | Actinidiaceae | 385 | | |
 | Ericales | Clethraceae | 92 | | |
 | Ericales | Cyrillaceae | 11 | | |
-| Ericales | Diapensiaceae | 16 | | |
+| Ericales | Diapensiaceae | 16 | Offered as an MSc project at RBGE | Feb 2026 |
 | Ericales | Fouquieriaceae | 11 | | |
 | Ericales | Lecythidaceae | 372 | | |
 | Ericales | Marcgraviaceae | 139 | | |
