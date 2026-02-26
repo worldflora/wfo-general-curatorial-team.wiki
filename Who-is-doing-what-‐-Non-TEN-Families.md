@@ -1,6 +1,7 @@
 ### We are using this to records who is curating non TEN Families. 
-
 If no one is listed then the default is WCVP/POWO.
+
+If you and your colleagues would be interested tackling some general curation in any of these groups, or would consider developing a Taxonomic Expert Network please contact [taxwg@​worldfloraonline.​org](mailto:taxwg@worldfloraonline.org)
 
 
 | Order | Family | Species | Note | Date |
