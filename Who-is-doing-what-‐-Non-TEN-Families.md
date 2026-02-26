@@ -202,7 +202,6 @@ If you and your colleagues would be interested tackling some general curation in
 | Pandanales | Cyclanthaceae | 231 | | |
 | Pandanales | Stemonaceae | 36 | | |
 | Pandanales | Triuridaceae | 59 | | |
-| Pandanales | Velloziaceae | 310 | | |
 | Paracryphiales | Paracryphiaceae | 38 | | |
 | Petrosaviales | Petrosaviaceae | 4 | | |
 | Piperales | Saururaceae | 7 | | |
