@@ -41,7 +41,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Asparagales | Tecophilaeaceae | 29 | | |
 | Asparagales | Xeronemataceae | 2 | | |
 | Asterales | Alseuosmiaceae | 9 | | |
-| Asterales | Argophyllaceae | 22 | Yohan Pillon | |
+| Asterales | Argophyllaceae | 22 | General Curatorial Team - Yohan Pilion | April 2026 |
 | Asterales | Calyceraceae | 56 | | |
 | Asterales | Goodeniaceae | 443 | | |
 | Asterales | Menyanthaceae | 76 | | |
@@ -112,7 +112,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Ericales | Symplocaceae | 403 | | |
 | Ericales | Tetrameristaceae | 3 | | |
 | Ericales | Theaceae | 315 | | |
-| Escalloniales | Escalloniaceae | 129 | | |
+| Escalloniales | Escalloniaceae | 129 | General Curatorial Team - Yohan Pilion | April 2026 |
 | Fabales | Quillajaceae | 2 | | |
 | Fabales | Surianaceae | 9 | | |
 | Fagales | Betulaceae | 207 | | |
@@ -202,7 +202,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Pandanales | Cyclanthaceae | 231 | | |
 | Pandanales | Stemonaceae | 36 | | |
 | Pandanales | Triuridaceae | 59 | | |
-| Paracryphiales | Paracryphiaceae | 38 | Yohan Pillon | |
+| Paracryphiales | Paracryphiaceae | 38 | General Curatorial Team - Yohan Pilion | April 2026 |
 | Petrosaviales | Petrosaviaceae | 4 | | |
 | Piperales | Saururaceae | 7 | | |
 | Poales | Ecdeiocoleaceae | 3 | | |
