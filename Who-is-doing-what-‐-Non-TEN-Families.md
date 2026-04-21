@@ -41,7 +41,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Asparagales | Tecophilaeaceae | 29 | | |
 | Asparagales | Xeronemataceae | 2 | | |
 | Asterales | Alseuosmiaceae | 9 | | |
-| Asterales | Argophyllaceae | 22 | | |
+| Asterales | Argophyllaceae | 22 | Yohan Pillon | |
 | Asterales | Calyceraceae | 56 | | |
 | Asterales | Goodeniaceae | 443 | | |
 | Asterales | Menyanthaceae | 76 | | |
@@ -202,7 +202,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Pandanales | Cyclanthaceae | 231 | | |
 | Pandanales | Stemonaceae | 36 | | |
 | Pandanales | Triuridaceae | 59 | | |
-| Paracryphiales | Paracryphiaceae | 38 | | |
+| Paracryphiales | Paracryphiaceae | 38 | Yohan Pillon | |
 | Petrosaviales | Petrosaviaceae | 4 | | |
 | Piperales | Saururaceae | 7 | | |
 | Poales | Ecdeiocoleaceae | 3 | | |
