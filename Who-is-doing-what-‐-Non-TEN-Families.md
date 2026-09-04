@@ -104,7 +104,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Ericales | Fouquieriaceae | 11 | | |
 | Ericales | Lecythidaceae | 372 | | |
 | Ericales | Marcgraviaceae | 139 | | |
-| Ericales | Mitrastemonaceae | 2 | | |
+| Ericales | Mitrastemonaceae | 2 | Curated by GTC - AE | Sept 2026 |
 | Ericales | Polemoniaceae | 441 | | |
 | Ericales | Roridulaceae | 2 | | |
 | Ericales | Sarraceniaceae | 48 | | |
