@@ -100,10 +100,9 @@ If you and your colleagues would be interested tackling some general curation in
 | Ericales | Actinidiaceae | 385 | | |
 | Ericales | Clethraceae | 92 | | |
 | Ericales | Cyrillaceae | 11 | | |
-| Ericales | Diapensiaceae | 16 | Offered as an MSc project at RBGE | Feb 2026 |
+| Ericales | Diapensiaceae | 16 | Offered as an MSc project at RBGE | 2026 |
 | Ericales | Fouquieriaceae | 11 | | |
 | Ericales | Lecythidaceae | 372 | | |
-| Ericales | Marcgraviaceae | 139 | | |
 | Ericales | Mitrastemonaceae | 2 | Curated by GTC - AE | Sept 2026 |
 | Ericales | Polemoniaceae | 441 | | |
 | Ericales | Roridulaceae | 2 | | |
