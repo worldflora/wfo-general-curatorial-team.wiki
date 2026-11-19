@@ -252,4 +252,4 @@ If you and your colleagues would be interested tackling some general curation in
 | Zingiberales | Heliconiaceae | 206 | Will become part of Zingiberales TEN? | |
 | Zingiberales | Strelitziaceae | 12 | Will become part of Zingiberales TEN? | |
 | Zygophyllales | Krameriaceae | 19 | | |
-| Zygophyllales | Zygophyllaceae | 293 | | |
+| Zygophyllales | Zygophyllaceae | 293 |The genera in subfamily Zygophylloideae have diverged not to follow POWO/Christenhusz & Byng (2018) |Nov 2026 |
