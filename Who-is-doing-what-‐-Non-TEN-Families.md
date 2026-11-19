@@ -183,6 +183,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Malpighiales | Linaceae | 274 | | |
 | Malpighiales | Pandaceae | 17 | | |
 | Malpighiales | Peraceae | 110 | | |
+| Malpighiales | Phyllanthaceae | 2,144 |Tribe Phyllanthae curated diverging from POWO | Nov 2026 |
 | Malpighiales | Picrodendraceae | 97 | | |
 | Malpighiales | Podostemaceae | 334 | | |
 | Malpighiales | Rafflesiaceae | 42 | | |
