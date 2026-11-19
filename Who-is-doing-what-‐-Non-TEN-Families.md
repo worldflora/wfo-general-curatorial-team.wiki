@@ -143,6 +143,7 @@ If you and your colleagues would be interested tackling some general curation in
 | Lamiales | Paulowniaceae | 11 | | |
 | Lamiales | Pedaliaceae | 76 | | |
 | Lamiales | Phrymaceae | 218 | | |
+| Lamiales | Plantaginaceae | 2,277 | NZ emdemics under curation from Heidi Meudt (Tepapa)| Nov 2026 |
 | Lamiales | Plocospermataceae | 1 | | |
 | Lamiales | Schlegeliaceae | 37 | | |
 | Lamiales | Stilbaceae | 42 | | |
